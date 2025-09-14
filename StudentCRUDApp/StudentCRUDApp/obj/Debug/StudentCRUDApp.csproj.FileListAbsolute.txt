@@ -1,0 +1,10 @@
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\bin\Debug\StudentCRUDApp.exe.config
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\bin\Debug\StudentCRUDApp.exe
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\bin\Debug\StudentCRUDApp.pdb
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\obj\Debug\StudentCRUDApp.csproj.AssemblyReference.cache
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\obj\Debug\StudentCRUDApp.Form1.resources
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\obj\Debug\StudentCRUDApp.Properties.Resources.resources
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\obj\Debug\StudentCRUDApp.csproj.GenerateResource.cache
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\obj\Debug\StudentCRUDApp.csproj.CoreCompileInputs.cache
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\obj\Debug\StudentCRUDApp.exe
+C:\Users\pascu\source\repos\StudentCRUDApp\StudentCRUDApp\obj\Debug\StudentCRUDApp.pdb
